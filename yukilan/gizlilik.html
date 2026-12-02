@@ -9,7 +9,7 @@
   .draft { background:#ffebee; color:#b71c1c; border:1px solid #ef9a9a; border-radius:8px; padding:10px 14px; font-size:14px; }
 </style></head>
 <body><main><h1>Kişisel Verilerin Korunması Aydınlatma Metni ve Gizlilik Politikası</h1>
-<p class="meta">Uygulama: Yük İlanları · Sürüm: 2026-11-26.2</p>
+<p class="meta">Uygulama: Yük İlanları · Sürüm: 2026-12-03</p>
 
 <p>Bu metin, Yük İlanları mobil uygulamasında ("Uygulama") işlenen kişisel verilere ilişkin olarak 6698 sayılı
 Kişisel Verilerin Korunması Kanunu ("KVKK") m. 10 uyarınca sizi bilgilendirmek ve App Store / Google Play
@@ -21,7 +21,14 @@ Web: <a href="https://stltechnology.com.tr">https://stltechnology.com.tr</a></p>
 
 <h2>2. Hangi kişisel verileri işliyoruz?</h2>
 <ul>
-  <li><b>Telefon numaranız:</b> giriş, hesap ve doğrulama için. Ad, e-posta, adres, kimlik numarası istemiyoruz.</li>
+  <li><b>Telefon numaranız:</b> telefonla giriş, hesap ve doğrulama için; Google ile girdiyseniz yalnızca ilan vermek
+      gibi numara gerektiren işlemlerde istenir. Adres veya kimlik numarası istemiyoruz.</li>
+  <li><b>Google ile giriş bilgileri (isteğe bağlı, Android):</b> "Google ile devam et"i seçerseniz Google hesabınızdaki
+      <b>adınız, e-posta adresiniz ve profil fotoğrafınız</b> ile kayıt ve son giriş zamanınız, girişinizi sağlamak için
+      Google Firebase Authentication'da tutulur. Kendi veritabanımıza bunlardan ad, e-posta ve fotoğraf kaydedilmez;
+      yalnızca hesabınızı tanıyan Firebase kullanıcı kimliği saklanır. Bu bilgiler diğer kullanıcılara gösterilmez.</li>
+  <li><b>Numara görüntüleme kaydı:</b> telefon numarası eklemediğiniz hesaplarda, günlük sınırı uygulamak için hangi
+      ilanların numarasını hangi gün açtığınız.</li>
   <li><b>Giriş doğrulama bilgileri:</b> giriş kodu Google Firebase Authentication ile gönderildiğinde telefon
       numaranız, doğrulama ve son giriş zamanı ile isteğin gerçek bir cihazdaki Uygulamadan geldiğini doğrulamak için
       kullanılan cihaz/uygulama doğrulama bilgileri (Android'de Google Play Integrity, iPhone'da Apple bildirim
@@ -47,10 +54,11 @@ göstermez, reklam/izleme amaçlı veri toplamaz ve verilerinizi <b>satmaz</b>.<
 
 <h2>3. Hangi amaçlarla işliyoruz?</h2>
 <ul>
-  <li>Hesabınızı oluşturmak, telefon numaranızı doğrulamak ve giriş yapmanızı sağlamak,</li>
+  <li>Hesabınızı oluşturmak, telefon numaranızı veya Google hesabınızı doğrulamak ve giriş yapmanızı sağlamak,</li>
   <li>Yük ve araç ilanlarını yayınlamak, aramanızı ve takip ettiğiniz rotalardaki yeni ilanları göstermek ve bildirmek,</li>
   
-  <li>Hizmetin güvenliğini sağlamak, kötüye kullanımı (sahte ilan, kapora dolandırıcılığı, spam) önlemek,</li>
+  <li>Hizmetin güvenliğini sağlamak, kötüye kullanımı (sahte ilan, kapora dolandırıcılığı, spam,
+      numaraların toplu olarak toplanması) önlemek,</li>
   <li>Yayındaki ilanlardan <b>piyasa istatistikleri</b> üretmek (rota bazında ortalama navlun, il bazında yük ve
       boş araç sayıları, haftalık rota fiyat endeksi) ve ön ödeme isteyen veya piyasanın çok altında fiyat içeren
       ilanlarda <b>genel bir dikkat uyarısı</b> göstermek. Bu uyarı; ilan metni, rota ortalamasına göre fiyat, aynı
@@ -81,6 +89,8 @@ göstermez, reklam/izleme amaçlı veri toplamaz ve verilerinizi <b>satmaz</b>.<
           Firebase'de numaranıza bağlı bir giriş kaydı oluşur,</li>
       <li><b>İleti Merkezi</b> (Türkiye'deki SMS hizmet sağlayıcısı): giriş kodunun gönderilmesi için telefon numaranız,</li>
     </ul></li>
+  <li><b>Google ile giriş</b> (Google LLC, Firebase Authentication): bu yolu seçerseniz adınız, e-posta adresiniz, profil
+      fotoğrafınız ve IP adresiniz,</li>
   
   <li><b>Google Firebase Cloud Messaging</b> (anlık bildirimlerin cihazınıza iletilmesi; bildirim jetonu),</li>
   <li><b>Yapay zekâ metin işleme hizmeti (Google Gemini):</b> kamuya açık gruplardan derlenen bazı ilan metinlerinin
@@ -106,7 +116,10 @@ telefon numarası giriş yapmamış kullanıcılara kısmen gizlenmiş olarak g�
       ilandaki telefon numarası en fazla 180 gün saklanır; sonra silinir. İlanın numarasız özeti (rota, araç, ücret)
       istatistik amacıyla anonim olarak tutulabilir.</li>
   <li>Bildirim jetonu: çıkış yaptığınızda, hesabınızı sildiğinizde veya jeton geçersizleştiğinde silinir.</li>
-  <li>Firebase Authentication giriş kaydı (telefon numarası, kayıt ve son giriş zamanı): hesabınızı silene kadar;
+  <li>Numara görüntüleme kaydı: yeni numara açtıkça 7 günden eskisi silinir; numara eklediğinizde veya hesabınızı
+      sildiğinizde tamamı silinir.</li>
+  <li>Firebase Authentication giriş kaydı (telefon numarası; Google ile girişte ad, e-posta, profil fotoğrafı; kayıt ve
+      son giriş zamanı): hesabınızı silene kadar;
       hesabınızı sildiğinizde silinir.</li>
   
   <li>Güvenlik kayıtları (IP, istek zamanı): en fazla 6 ay.</li>
@@ -119,7 +132,7 @@ kaldırabilir veya stlteknoloji.2026@gmail.com adresine yazabilirsiniz.</p>
 
 <h2>8. Hesap ve veri silme</h2>
 <p>Hesabınızı Uygulamada <b>Profil &gt; Hesabımı sil</b> ile dilediğiniz zaman silebilirsiniz. Uygulamaya
-erişemiyorsanız, kayıtlı telefon numaranızı yazarak stlteknoloji.2026@gmail.com adresinden silme talep edebilirsiniz.
+erişemiyorsanız, kayıtlı telefon numaranızı yazarak (Google ile girdiyseniz o Google e-posta adresinizden) stlteknoloji.2026@gmail.com adresinden silme talep edebilirsiniz.
 Silme ile hesabınız, Google Firebase Authentication'daki giriş kaydınız, rotalarınız, defter kayıtlarınız,
 bildirim jetonlarınız ve Uygulamadan verdiğiniz ilanlar silinir veya yayından kaldırılır. Ayrıntı: <a href="hesap-silme">Hesap ve veri silme</a>.</p>
 
