@@ -5,6 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yük İlanları</title>
 <meta name="description" content="Gruplardaki tüm yükler, piyasa fiyatı ve dolandırıcılık uyarısı. Ücretsiz.">
+<script>
+  (function () {
+    var IOS = "https://apps.apple.com/tr/app/y%C3%BCk-i-lanlar%C4%B1/id6837210371?l=tr";
+    var ANDROID = "https://play.google.com/store/apps/details?id=tr.com.stltechnology.yukilan";
+    var ua = navigator.userAgent || "";
+    var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
+                (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    if (/android/i.test(ua)) location.replace(ANDROID);
+    else if (isIOS) location.replace(IOS);
+  })();
+</script>
 <style>
   :root { --bg:#f5f7fb; --card:#fff; --ink:#0d2b52; --muted:#4a5a70; --accent:#1565c0; }
   @media (prefers-color-scheme: dark) { :root { --bg:#0b1626; --card:#13233a; --ink:#e8eef7; --muted:#a9b6c8; --accent:#64b5f6; } }
