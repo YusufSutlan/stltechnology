@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Servis Hattı – Hemen İndir | STL TECHNOLOGY</title>
+<meta name="description" content="Türkiye'nin 81 ilinden boş araç, şoför, S/C/L/P/J plaka ve satılık araç ilanları tek yerde. Aracı yok, komisyon yok, tamamen ücretsiz.">
+<link rel="canonical" href="https://stltechnology.com.tr/servis-hatti/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#083630">
+
+<!-- WhatsApp / Telegram / Facebook önizlemesi -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="STL TECHNOLOGY">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://stltechnology.com.tr/servis-hatti/">
+<meta property="og:title" content="Servis Hattı – 81 İlden Servis, Şoför ve Plaka İlanları">
+<meta property="og:description" content="Türkiye'nin 81 ilinden boş araç, şoför, S/C/L/P/J plaka ve satılık araç ilanları tek yerde. Aracı yok, komisyon yok, tamamen ücretsiz.">
+<meta property="og:image" content="https://stltechnology.com.tr/servis-hatti/onizleme.jpg">
+<meta property="og:image:secure_url" content="https://stltechnology.com.tr/servis-hatti/onizleme.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Servis Hattı – Türkiye'nin 81 ilinden boş araç, şoför, S/C/L/P/J plaka ve satılık araç ilanları">
+
+<!-- Twitter / X kart önizlemesi -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Servis Hattı – 81 İlden Servis, Şoför ve Plaka İlanları">
+<meta name="twitter:description" content="Türkiye'nin 81 ilinden boş araç, şoför, S/C/L/P/J plaka ve satılık araç ilanları tek yerde. Aracı yok, komisyon yok, tamamen ücretsiz.">
+<meta name="twitter:image" content="https://stltechnology.com.tr/servis-hatti/onizleme.jpg">
+<meta name="twitter:image:alt" content="Servis Hattı – 81 ilden servis, şoför, plaka ve satılık araç ilanları">
+
+<style>
+  :root {
+    --bg-top: #05221f;
+    --bg-mid: #0a3f38;
+    --bg-bot: #0f6257;
+    --surface: rgba(7, 36, 33, 0.72);
+    --border: rgba(110, 224, 210, 0.28);
+    --teal: #0f8b7d;
+    --teal-bright: #14a695;
+    --teal-soft: #cef0ea;
+    --muted: #9fd3cb;
+    --gold: #f8d360;
+    --gold-bg: rgba(248, 211, 96, 0.12);
+    --gold-border: rgba(248, 211, 96, 0.45);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+      radial-gradient(circle at 50% 16%, rgba(56, 214, 195, 0.18), transparent 55%),
+      linear-gradient(160deg, var(--bg-top) 0%, var(--bg-mid) 52%, var(--bg-bot) 100%);
+    color: #fff;
+    text-align: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    padding: 24px 18px;
+    line-height: 1.5;
+  }
+
+  main {
+    width: 100%;
+    max-width: 480px;
+    padding: 32px 24px 28px;
+    border-radius: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    box-shadow: 0 24px 60px rgba(0, 12, 10, 0.42);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+  }
+
+  .icon {
+    width: 96px;
+    height: 96px;
+    margin: 0 auto 18px;
+    border-radius: 22px;
+    overflow: hidden;
+    border: 2px solid rgba(79, 209, 197, 0.6);
+    box-shadow: 0 12px 28px rgba(0, 16, 14, 0.45);
+    background: #0d1b2a;
+  }
+
+  .icon img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  h1 {
+    font-size: clamp(32px, 8vw, 40px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+
+  .sub {
+    color: var(--teal-soft);
+    margin: 12px auto 16px;
+    font-size: 16.5px;
+    max-width: 400px;
+  }
+
+  .free {
+    display: inline-block;
+    padding: 7px 16px;
+    border-radius: 999px;
+    background: var(--gold-bg);
+    border: 1px solid var(--gold-border);
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 14.5px;
+    margin-bottom: 18px;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+
+  .tags span {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--teal-soft);
+    background: rgba(15, 139, 125, 0.22);
+    border: 1px solid rgba(110, 224, 210, 0.25);
+    padding: 5px 11px;
+    border-radius: 999px;
+  }
+
+  .redirect-bar {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+    padding: 10px 14px;
+    border-radius: 12px;
+    background: rgba(20, 166, 149, 0.18);
+    border: 1px solid rgba(79, 209, 197, 0.42);
+    font-size: 14px;
+    color: #e6faf6;
+  }
+
+  .redirect-bar.visible {
+    display: flex;
+  }
+
+  .redirect-bar button {
+    background: rgba(255, 255, 255, 0.14);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 8px;
+    padding: 4px 11px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+  }
+
+  .redirect-bar button:hover {
+    background: rgba(255, 255, 255, 0.24);
+  }
+
+  .btns {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    justify-content: center;
+  }
+
+  .store-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 14px;
+    width: 100%;
+    padding: 13px 18px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.34);
+    background: rgba(3, 18, 16, 0.85);
+    color: #fff;
+    text-decoration: none;
+    text-align: left;
+    transition: transform 0.14s ease, background 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+  }
+
+  .store-btn:hover {
+    transform: translateY(-1px);
+    background: rgba(6, 28, 25, 0.96);
+    border-color: rgba(255, 255, 255, 0.65);
+  }
+
+  .store-btn:active {
+    transform: translateY(0);
+  }
+
+  .store-btn.primary {
+    order: -1;
+    background: linear-gradient(135deg, var(--teal) 0%, var(--teal-bright) 100%);
+    border-color: rgba(178, 245, 234, 0.78);
+    box-shadow: 0 10px 26px rgba(15, 139, 125, 0.45);
+  }
+
+  .store-btn.primary:hover {
+    background: linear-gradient(135deg, #119889 0%, #17b6a4 100%);
+    border-color: #fff;
+  }
+
+  .store-btn svg {
+    flex-shrink: 0;
+  }
+
+  .store-btn .label {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+
+  .store-btn small {
+    display: block;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    opacity: 0.86;
+  }
+
+  .store-btn strong {
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.2;
+  }
+
+  .store-btn .rec {
+    display: none;
+    margin-left: auto;
+    padding: 4px 9px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.2);
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+
+  .store-btn.primary .rec {
+    display: inline-block;
+  }
+
+  .hint {
+    margin-top: 14px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+
+  footer {
+    margin-top: 26px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(110, 224, 210, 0.16);
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  footer a {
+    color: var(--teal-soft);
+    text-decoration: none;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+  }
+
+  .legal-links {
+    margin-top: 8px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 12.5px;
+  }
+
+  @media (min-width: 480px) {
+    .btns.desktop-grid {
+      flex-direction: row;
+    }
+    .btns.desktop-grid .store-btn {
+      flex: 1 1 0;
+    }
+  }
+</style>
+</head>
+<body>
+  <main>
+    <div class="icon">
+      <img src="icon.png" alt="Servis Hattı uygulama ikonu" width="96" height="96">
+    </div>
+
+    <h1>Servis Hattı</h1>
+    <p class="sub">Türkiye'nin 81 ilinden boş araç, şoför, S/C/L/P/J plaka ve satılık araç ilanları tek yerde.</p>
+    <p class="free">Aracı yok, komisyon yok, tamamen ücretsiz.</p>
+
+    <div class="tags" aria-label="İlan kategorileri">
+      <span>81 İl</span>
+      <span>Boş Araç &amp; İş</span>
+      <span>Şoför &amp; Hostes</span>
+      <span>S / C / L / P / J Plaka</span>
+      <span>Satılık Araç</span>
+    </div>
+
+    <div id="redirect-bar" class="redirect-bar" role="status" aria-live="polite">
+      <span id="redirect-msg">Mağazaya yönlendiriliyorsunuz…</span>
+      <button type="button" id="cancel-redirect">İptal</button>
+    </div>
+
+    <div id="store-btns" class="btns desktop-grid">
+      <a id="btn-android" class="store-btn" href="https://play.google.com/store/apps/details?id=com.stlteknoloji.servisim">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M3.6 2.3a1.5 1.5 0 0 0-.6 1.2v17c0 .5.2.9.6 1.2l9.5-9.7L3.6 2.3Zm10.7 10.9-2.1 2.1 4.9 2.8c.9.5 1.8.2 2.2-.4l-5-4.5Zm0-2.4 5-4.5c-.4-.6-1.3-.9-2.2-.4l-4.9 2.8 2.1 2.1Zm6.4 1.2c0-.6-.3-1.1-.8-1.4l-1.9-1.1-2.5 2.5 2.5 2.5 1.9-1.1c.5-.3.8-.8.8-1.4Z"/>
+        </svg>
+        <span class="label">
+          <small>HEMEN İNDİR</small>
+          <strong>Google Play</strong>
+        </span>
+        <span class="rec">Önerilen</span>
+      </a>
+
+      <a id="btn-ios" class="store-btn" href="https://apps.apple.com/tr/app/servis-hatt%C4%B1/id6841878662?l=tr">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.68-.82 1.13-1.97 1.01-3.11-.98.04-2.16.65-2.86 1.47-.62.72-1.17 1.88-1.02 3 1.09.08 2.2-.55 2.87-1.36Z"/>
+        </svg>
+        <span class="label">
+          <small>HEMEN İNDİR</small>
+          <strong>App Store</strong>
+        </span>
+        <span class="rec">Önerilen</span>
+      </a>
+    </div>
+
+    <p id="manual-hint" class="hint">Uygulama içi tarayıcıdaysanız yukarıdaki mağaza butonuna dokunarak doğrudan indirebilirsiniz.</p>
+
+    <footer>
+      <div>Bir <a href="https://stltechnology.com.tr/">STL TECHNOLOGY</a> uygulamasıdır.</div>
+      <div class="legal-links">
+        <a href="https://stltechnology.com.tr/servis-ilanlari/">Hakkında</a>
+        <a href="https://stltechnology.com.tr/servis-ilanlari/gizlilik.html">Gizlilik</a>
+        <a href="https://stltechnology.com.tr/servis-ilanlari/kvkk.html">KVKK</a>
+        <a href="https://stltechnology.com.tr/servis-ilanlari/iletisim.html">İletişim</a>
+      </div>
+    </footer>
+  </main>
+
+<script>
+  (function () {
+    var ANDROID_URL = "https://play.google.com/store/apps/details?id=com.stlteknoloji.servisim";
+    var IOS_URL = "https://apps.apple.com/tr/app/servis-hatt%C4%B1/id6841878662?l=tr";
+
+    var ua = navigator.userAgent || "";
+    var isAndroid = /android/i.test(ua);
+    var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
+                (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    var skipAuto = /[?&](noredirect|iptal)=1/i.test(window.location.search || "");
+
+    var btns = document.getElementById("store-btns");
+    var btnAndroid = document.getElementById("btn-android");
+    var btnIOS = document.getElementById("btn-ios");
+    var bar = document.getElementById("redirect-bar");
+    var msg = document.getElementById("redirect-msg");
+    var cancelBtn = document.getElementById("cancel-redirect");
+
+    var targetUrl = null;
+    var storeName = "";
+
+    if (isAndroid) {
+      btns.classList.remove("desktop-grid");
+      btnAndroid.classList.add("primary");
+      targetUrl = ANDROID_URL;
+      storeName = "Google Play";
+    } else if (isIOS) {
+      btns.classList.remove("desktop-grid");
+      btnIOS.classList.add("primary");
+      targetUrl = IOS_URL;
+      storeName = "App Store";
+    }
+
+    if (!targetUrl || skipAuto) return;
+
+    msg.textContent = storeName + "'a yönlendiriliyorsunuz…";
+    if (storeName === "Google Play") {
+      msg.textContent = "Google Play'e yönlendiriliyorsunuz…";
+    }
+    bar.classList.add("visible");
+
+    var cancelled = false;
+    var timer = window.setTimeout(function () {
+      if (!cancelled) {
+        window.location.href = targetUrl;
+      }
+    }, 1500);
+
+    function cancelRedirect() {
+      if (cancelled) return;
+      cancelled = true;
+      window.clearTimeout(timer);
+      bar.classList.remove("visible");
+    }
+
+    cancelBtn.addEventListener("click", cancelRedirect);
+    btnAndroid.addEventListener("click", cancelRedirect);
+    btnIOS.addEventListener("click", cancelRedirect);
+    window.addEventListener("pagehide", cancelRedirect);
+  })();
+</script>
+</body>
+</html>
