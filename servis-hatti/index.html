@@ -31,6 +31,20 @@
 <meta name="twitter:image" content="https://stltechnology.com.tr/servis-hatti/onizleme.jpg">
 <meta name="twitter:image:alt" content="Servis Hattı – 81 ilden servis, şoför, plaka ve satılık araç ilanları">
 
+<script>
+  (function () {
+    var ANDROID = "https://play.google.com/store/apps/details?id=com.stlteknoloji.servisim";
+    var IOS = "https://apps.apple.com/tr/app/servis-hatt%C4%B1/id6841878662?l=tr";
+    if (/[?&]noredirect=1(?:&|$)/i.test(window.location.search || "")) return;
+    var ua = navigator.userAgent || "";
+    var isAndroid = /android/i.test(ua);
+    var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
+                (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    if (isAndroid) window.location.replace(ANDROID);
+    else if (isIOS) window.location.replace(IOS);
+  })();
+</script>
+
 <style>
   :root {
     --bg-top: #05221f;
@@ -137,41 +151,6 @@
     border: 1px solid rgba(110, 224, 210, 0.25);
     padding: 5px 11px;
     border-radius: 999px;
-  }
-
-  .redirect-bar {
-    display: none;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    flex-wrap: wrap;
-    margin-bottom: 18px;
-    padding: 10px 14px;
-    border-radius: 12px;
-    background: rgba(20, 166, 149, 0.18);
-    border: 1px solid rgba(79, 209, 197, 0.42);
-    font-size: 14px;
-    color: #e6faf6;
-  }
-
-  .redirect-bar.visible {
-    display: flex;
-  }
-
-  .redirect-bar button {
-    background: rgba(255, 255, 255, 0.14);
-    color: #fff;
-    border: 1px solid rgba(255, 255, 255, 0.35);
-    border-radius: 8px;
-    padding: 4px 11px;
-    font-size: 13px;
-    font-weight: 600;
-    cursor: pointer;
-    font-family: inherit;
-  }
-
-  .redirect-bar button:hover {
-    background: rgba(255, 255, 255, 0.24);
   }
 
   .btns {
@@ -319,11 +298,6 @@
       <span>Satılık Araç</span>
     </div>
 
-    <div id="redirect-bar" class="redirect-bar" role="status" aria-live="polite">
-      <span id="redirect-msg">Mağazaya yönlendiriliyorsunuz…</span>
-      <button type="button" id="cancel-redirect">İptal</button>
-    </div>
-
     <div id="store-btns" class="btns desktop-grid">
       <a id="btn-android" class="store-btn" href="https://play.google.com/store/apps/details?id=com.stlteknoloji.servisim">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -363,63 +337,18 @@
 
 <script>
   (function () {
-    var ANDROID_URL = "https://play.google.com/store/apps/details?id=com.stlteknoloji.servisim";
-    var IOS_URL = "https://apps.apple.com/tr/app/servis-hatt%C4%B1/id6841878662?l=tr";
-
     var ua = navigator.userAgent || "";
     var isAndroid = /android/i.test(ua);
     var isIOS = /iPhone|iPad|iPod/i.test(ua) ||
                 (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-    var skipAuto = /[?&](noredirect|iptal)=1/i.test(window.location.search || "");
-
     var btns = document.getElementById("store-btns");
-    var btnAndroid = document.getElementById("btn-android");
-    var btnIOS = document.getElementById("btn-ios");
-    var bar = document.getElementById("redirect-bar");
-    var msg = document.getElementById("redirect-msg");
-    var cancelBtn = document.getElementById("cancel-redirect");
-
-    var targetUrl = null;
-    var storeName = "";
-
     if (isAndroid) {
       btns.classList.remove("desktop-grid");
-      btnAndroid.classList.add("primary");
-      targetUrl = ANDROID_URL;
-      storeName = "Google Play";
+      document.getElementById("btn-android").classList.add("primary");
     } else if (isIOS) {
       btns.classList.remove("desktop-grid");
-      btnIOS.classList.add("primary");
-      targetUrl = IOS_URL;
-      storeName = "App Store";
+      document.getElementById("btn-ios").classList.add("primary");
     }
-
-    if (!targetUrl || skipAuto) return;
-
-    msg.textContent = storeName + "'a yönlendiriliyorsunuz…";
-    if (storeName === "Google Play") {
-      msg.textContent = "Google Play'e yönlendiriliyorsunuz…";
-    }
-    bar.classList.add("visible");
-
-    var cancelled = false;
-    var timer = window.setTimeout(function () {
-      if (!cancelled) {
-        window.location.href = targetUrl;
-      }
-    }, 1500);
-
-    function cancelRedirect() {
-      if (cancelled) return;
-      cancelled = true;
-      window.clearTimeout(timer);
-      bar.classList.remove("visible");
-    }
-
-    cancelBtn.addEventListener("click", cancelRedirect);
-    btnAndroid.addEventListener("click", cancelRedirect);
-    btnIOS.addEventListener("click", cancelRedirect);
-    window.addEventListener("pagehide", cancelRedirect);
   })();
 </script>
 </body>
